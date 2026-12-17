@@ -11,7 +11,7 @@
   "exports": {
     ".": {
       "require": "./cjs/index.cjs",
-      "import": "index.js"
+      "import": "./index.js"
     },
     "./*": {
       "require": "./cjs/*.cjs",
